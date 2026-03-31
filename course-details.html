@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Details | EduStream</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">Edu<span>Stream</span></a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="hamburger" onclick="toggleMenu()">☰</div>
+    </header>
+
+    <div style="background: var(--dark); color: white; padding: 4rem 8%;">
+        <div class="container" style="padding: 0;">
+            <h1 style="font-size: 2.5rem; margin-bottom: 1rem;">Full-Stack Web Development Bootcamp 2026</h1>
+            <p style="font-size: 1.2rem; opacity: 0.9; max-width: 800px;">The only course you need to learn to code and become a full-stack web developer. Covers HTML, CSS, JS, Node, and React.</p>
+            <div style="margin-top: 1.5rem;">
+                <span style="color: #f59e0b;">★★★★★ (4.9 Rating)</span> | <span>Instructor: Dr. Angela Yu</span>
+            </div>
+        </div>
+    </div>
+
+    <section class="container" style="display: grid; grid-template-columns: 2fr 1fr; gap: 3rem;">
+        <div class="main-info">
+            <h3>Description</h3>
+            <p style="margin: 1rem 0;">This comprehensive course is designed for beginners and intermediates who want to master web development from scratch. You will build over 15 real-world projects, including a weather app, a blog platform, and a fully functional e-commerce site.</p>
+            
+            <h3 style="margin-top: 2rem;">Curriculum</h3>
+            <ul style="margin-top: 1rem; background: white; border-radius: 8px; overflow: hidden; border: 1px solid #e2e8f0;">
+                <li style="padding: 1rem; border-bottom: 1px solid #e2e8f0;">1. Introduction to the Web</li>
+                <li style="padding: 1rem; border-bottom: 1px solid #e2e8f0;">2. HTML5 & CSS3 Deep Dive</li>
+                <li style="padding: 1rem; border-bottom: 1px solid #e2e8f0;">3. JavaScript Essentials (ES6+)</li>
+                <li style="padding: 1rem;">4. Building Apps with React & Node.js</li>
+            </ul>
+        </div>
+
+        <aside style="background: white; padding: 2rem; border-radius: 12px; box-shadow: var(--shadow); height: fit-content; position: sticky; top: 100px;">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600" style="width: 100%; border-radius: 8px; margin-bottom: 1rem;">
+            <h2 style="margin-bottom: 1rem;">$19.99</h2>
+            <button style="width: 100%; padding: 1rem; background: var(--primary); color: white; border: none; border-radius: 8px; font-weight: 700; cursor: pointer;">Enroll Now</button>
+            <ul style="margin-top: 1.5rem; font-size: 0.9rem;">
+                <li>✓ Full lifetime access</li>
+                <li>✓ 45 hours on-demand video</li>
+                <li>✓ Certificate of completion</li>
+            </ul>
+        </aside>
+    </section>
+
+    <script>function toggleMenu() { document.getElementById('navLinks').classList.toggle('active'); }</script>
+</body>
+</html>
